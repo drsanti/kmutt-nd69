@@ -124,7 +124,8 @@ Stop any lab with **Ctrl+C**.
 **Script:** `lab9_1_static_cell.py` · **Lesson:** [01 — Animation on a small screen](../lessons/01-animation-on-a-small-screen.md)
 
 ```bash
-python lab9_1_static_cell.py
+python lab9_1_static_cell.py  # py lab9_1_static_cell.py
+# python lab9_1_static_cell.py --port COM17
 ```
 
 A **CELL** tab appears on the board's screen. Your drawing area is x 0–319, **y 46–221** (the tabs are above it). y grows **down**.
@@ -146,7 +147,9 @@ A **CELL** tab appears on the board's screen. Your drawing area is x 0–319, **
 **Script:** `lab9_2_animation_loop.py`
 
 ```bash
-python lab9_2_animation_loop.py
+python lab9_2_animation_loop.py     
+# python lab9_2_animation_loop.py --port COM17
+
 python lab9_2_animation_loop.py --fps 5      # fewer frames: is the box slower?
 ```
 
@@ -168,7 +171,10 @@ python lab9_2_animation_loop.py --fps 5      # fewer frames: is the box slower?
 
 ```bash
 python lab9_3_conveyor.py            # ws28p: tilt it left / right
+# py lab9_3_conveyor.py --port COM17
+
 python lab9_3_conveyor.py --replay   # es3c28p: recorded motion
+# py lab9_3_conveyor.py --port COM17 --replay
 ```
 
 | Step | What the code does |
@@ -189,6 +195,7 @@ python lab9_3_conveyor.py --replay   # es3c28p: recorded motion
 
 ```bash
 python lab9_4_robot_arm.py           # tap a point on the screen; the arm reaches for it
+# py lab9_4_robot_arm.py --port COM17
 ```
 
 | Step | What the code does |
@@ -209,6 +216,7 @@ python lab9_4_robot_arm.py           # tap a point on the screen; the arm reache
 
 ```bash
 python lab9_5_digital_twin.py                         # ws28p: shake it hard = EMERGENCY STOP, tap = reset
+# py lab9_5_digital_twin.py --port COM17
 python lab9_5_digital_twin.py --replay --auto-reset   # es3c28p: recorded motion, resets by itself
 ```
 

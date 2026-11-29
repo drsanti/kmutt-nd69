@@ -166,7 +166,6 @@ Each course totals **29.5 h**: Online 21 h + Onsite 8.5 h.
 - [Week 07 — Edge AI Theory](nd1/docs/week07/README.md)
 - [Week 08 — Edge AI Data, Training, Testing, and Firmware](nd1/docs/week08/README.md)
 - [Week 09 — Seeing the Signal: Visualization for Edge AI](nd1/docs/week09/README.md)
-- [Week 09 — Interactive Presentation (85 slides, Web + Desktop App)](nd1/docs/week09/presentation/README.md)
 - [Thai lessons](nd1/docs/week02/lessons/README.md)
 - [Thai illustrations](nd1/docs/week02/lessons/images/README.md)
 - [English edition](nd1/docs/week02/lessons/EN/README.md)
