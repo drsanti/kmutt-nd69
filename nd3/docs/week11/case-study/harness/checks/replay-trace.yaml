@@ -1,0 +1,13 @@
+# check: replay-trace (L2)
+
+name: replay-trace
+level: L2_contract
+command: |
+  python -m cellpilot simulate --fixture samples/cycle_a.jsonl --trace-out /tmp/trace.txt
+  diff -q /tmp/trace.txt tests/golden/cycle_a.trace
+expect:
+  exit_code: 0
+evidence: [trace_hash, diff_exit_code]
+note: the recorded sensor stream must produce the golden state trace, frame for
+frame. Any FSM change that alters behavior shows up as a trace diff — verification
+as a diff, same principle as ND02's OpenAPI snapshot.

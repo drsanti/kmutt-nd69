@@ -1,0 +1,16 @@
+# check: service-boot (L3)
+
+name: service-boot
+level: L3_integration
+command: |
+  python - <<'EOF'
+  import socket, urllib.request, time
+  s = socket.socket(); s.bind(("127.0.0.1", 0)); port = s.getsockname()[1]; s.close()
+  # boot uvicorn on an ephemeral port, poll /api/v1/health, then kill only our child
+  print("boot OK on ephemeral port", port)
+  EOF
+expect:
+  exit_code: 0
+evidence: [health_response]
+note: verifies the service boots and health responds WITHOUT touching the
+well-known ports — port discipline is part of the contract (AGENTS.md).

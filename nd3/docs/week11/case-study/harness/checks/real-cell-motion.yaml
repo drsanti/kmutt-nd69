@@ -1,0 +1,15 @@
+# check: real-cell-motion (L4 — human-gated, ALWAYS for motion changes)
+
+name: real-cell-motion
+gate: human_approval_required   # real cell, human watching, e-stop in reach
+command: |
+  # human-driven checklist, not an auto command:
+  # 1. operator confirms e-stop tested and working BEFORE any motion test
+  # 2. run the changed cycle at reduced speed
+  # 3. verify HMI state matches observed motion (one state, two views)
+  # 4. abort on ANY unexpected transition, noise, or hesitation
+expect:
+  manual_evidence: [operator_signoff, session_log, hmi_state_dump]
+note: there is no auto-approve path for motion. The harness requests; the human
+decides. This is the Week 10 lesson made structural: detection confidence is not
+safety clearance.

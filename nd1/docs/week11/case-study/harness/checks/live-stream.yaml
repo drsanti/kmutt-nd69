@@ -1,0 +1,16 @@
+# check: live-stream (L4 — hardware-gated)
+# This check needs a physical board and a human present. The harness
+# requests it; it never fakes it.
+
+name: live-stream
+gate: human_approval_required   # board attached, operator present
+command: |
+  python -m ghbuddy status --port auto --duration 60
+expect:
+  exit_code: 0
+  stdout_contains: ["lost=0"]
+  # 60 s at 50 Hz must show zero lost samples and no reboot banner
+forbidden_in_output: ["rst:0x15", "USB_UART_CHIP_RESET"]
+evidence: [stdout_hash, session_log]
+note: the forbidden strings are the measured reboot signature from
+AGENTS.md — if they appear, the serial contract was violated.

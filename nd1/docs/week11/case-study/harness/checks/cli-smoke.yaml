@@ -1,0 +1,12 @@
+# check: cli-smoke (L2)
+
+name: cli-smoke
+level: L2_contract
+command: |
+  python -m ghbuddy --help
+  python -m ghbuddy status --replay samples/demo.csv --once
+expect:
+  exit_code: 0
+  stdout_contains: ["status", "record", "alert-test"]
+evidence: [exit_code, stdout_hash]
+note: every command must expose --replay; --help must list all three.

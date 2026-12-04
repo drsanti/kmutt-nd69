@@ -1,0 +1,36 @@
+# hermes.yaml — cellpilot verification harness (fictional)
+
+Encodes the cell safety spec as runnable checks. L4 is human-gated for EVERY
+motion-affecting change — there is no auto-approve path for actuation.
+
+```yaml
+name: cellpilot
+trigger:
+  on: [commit, pr, manual]
+levels:
+  L0_static:
+    - python -m cellpilot fsm-lint        # every state: timeout + transitions
+    - python -m compileall -q src/
+  L1_unit:
+    - pytest tests/ -q                     # transitions, guards, timeouts
+  L2_contract:
+    - checks/replay-trace.yaml             # fixture → expected state trace
+    - checks/fault-injection.yaml          # sensor drop, e-stop mid-move
+  L3_integration:
+    - checks/simulated-cell.yaml           # full loop, dry_run actuators
+  L4_human:
+    - checks/real-cell-motion.yaml         # gate: ALWAYS for motion changes
+gates:
+  block_on: [L0_static, L1_unit, L2_contract]
+  warn_on:   [L3_integration]
+  human_approval_for: [ANY motion-affecting change — no exceptions,
+                       safety.py or e-stop path, FSM transition table,
+                       merges to main, pushes]
+report:
+  format: table
+  evidence: [exit_code, stdout_hash, state_trace, fault_log]
+notes:
+  - L4 is not a limitation; it is the definition of done for anything that moves.
+  - The harness may REQUEST an L4 run; only a human with an e-stop in reach
+    can PASS it.
+```

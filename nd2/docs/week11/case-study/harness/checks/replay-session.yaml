@@ -1,0 +1,12 @@
+# check: replay-session (L3)
+
+name: replay-session
+level: L3_integration
+command: |
+  python scripts/replay_session.py samples/ws_session.jsonl --once
+expect:
+  exit_code: 0
+  stdout_contains: ["frames=", "rejected=0"]
+evidence: [stdout_hash, session_log]
+note: full recorded WS session through the real pipeline; rejected=0 means no
+frame violated the schema end-to-end.

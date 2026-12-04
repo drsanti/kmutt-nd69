@@ -1,0 +1,31 @@
+# hermes.yaml — greenhouse-buddy verification harness (fictional)
+
+The Hermes harness for this project. It encodes the Week 10 spec as runnable checks.
+Levels follow chapter 06 (Hermes): L0 static, L1 unit, L2 contract/replay, L3 integration,
+L4 hardware (human-gated).
+
+```yaml
+name: greenhouse-buddy
+trigger:
+  on: [commit, pr, manual]        # L0-L3 run automatically; L4 never auto-runs
+levels:
+  L0_static:
+    - python -m compileall -q src/
+    - python -m ghbuddy --help
+  L1_unit:
+    - python -m pytest tests/ -q
+  L2_contract:
+    - checks/replay-determinism.yaml
+    - checks/cli-smoke.yaml
+  L3_integration:
+    - checks/package-audit.yaml    # pinned wheel, no source leaks
+  L4_hardware:
+    - checks/live-stream.yaml      # gate: requires board + human approval
+report:
+  format: table                    # check | cmd | result | evidence
+  evidence: [exit_code, stdout_hash, file_hash]
+gates:
+  block_on: [L0_static, L1_unit, L2_contract, L3_integration]
+  warn_on:   [L4_hardware]
+  human_approval_for: [merge_to_main, push, dist/, requirements.txt pins]
+```

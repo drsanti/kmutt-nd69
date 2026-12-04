@@ -1,0 +1,13 @@
+# check: fault-injection (L2)
+
+name: fault-injection
+level: L2_contract
+command: |
+  pytest tests/test_fault_injection.py -q
+expect:
+  exit_code: 0
+  stdout_contains: ["passed"]
+evidence: [pytest_output, fault_log]
+note: injects the three canonical faults — sensor drop mid-cycle, e-stop during
+RUNNING, e-stop during PAUSED — and asserts each reaches FAULT within budget
+(e-stop < 100 ms per AGENTS.md invariant 3).

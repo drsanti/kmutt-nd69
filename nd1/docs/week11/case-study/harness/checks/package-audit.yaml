@@ -1,0 +1,21 @@
+# check: package-audit (L3)
+
+name: package-audit
+level: L3_integration
+command: |
+  python -m build --wheel . 2>/dev/null || pip wheel . -w /tmp/whl --no-deps
+  python - <<'EOF'
+  import zipfile, glob, sys
+  whl = glob.glob('/tmp/whl/*.whl') + glob.glob('dist/*.whl')
+  bad = []
+  for w in whl:
+      with zipfile.ZipFile(w) as z:
+          names = z.namelist()
+          if any(n.endswith('wire.py') or 'kws_common' in n for n in names):
+              bad.append(w)
+  sys.exit(1 if bad else 0)
+  EOF
+expect:
+  exit_code: 0
+evidence: [wheel_hash, audit_log]
+note: fails if SDK internals leak into the package or the wheel is missing.

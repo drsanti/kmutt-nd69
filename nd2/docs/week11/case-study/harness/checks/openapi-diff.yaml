@@ -1,0 +1,12 @@
+# check: openapi-diff (L2)
+
+name: openapi-diff
+level: L2_contract
+command: |
+  pytest server/tests/test_openapi_snapshot.py -q
+expect:
+  exit_code: 0
+evidence: [openapi_diff]
+note: fails when the generated OpenAPI spec differs from the committed snapshot
+without --update-snapshot. The diff IS the review artifact — an agent that
+reshaped a response shows up here before merge.

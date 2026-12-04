@@ -1,0 +1,11 @@
+# check: live-browser-session (L4 — human-gated)
+
+name: live-browser-session
+gate: human_approval_required   # real board + human at the browser
+command: |
+  # human-driven: open http://127.0.0.1:5173 with a board streaming
+  # verify: telemetry list updates, reconnect resumes, no console errors
+expect:
+  manual_evidence: [screenshot, browser_console_clean]
+note: the only check that proves the human-visible outcome. Everything above
+proves the machine-visible contracts.

@@ -1,0 +1,2 @@
+# greenhouse-buddy requirements - pinned, one wheel per platform
+robotos_edge==0.2.9

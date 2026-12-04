@@ -16,4 +16,6 @@ Course documents for the embedded track.
 - [Week 07 — Edge AI Theory](week07/README.md)
 - [Week 08 — Edge AI Data, Training, Testing, and Firmware](week08/README.md)
 - [Week 09 — Seeing the Signal: Visualization for Edge AI](week09/README.md)
+- [Week 10 — The System You Built: Architecture & Design Lecture](week10/README.md)
+- [Week 11 — Working with AI Agents: Supplementary Guide](week11/README.md)
 - [Track index](../README.md)

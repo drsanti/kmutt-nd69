@@ -1,0 +1,33 @@
+# hermes.yaml — fleetboard verification harness (fictional)
+
+Encodes the Week 10 service spec as runnable checks. L4 (real browser + board)
+is human-gated.
+
+```yaml
+name: fleetboard
+trigger:
+  on: [commit, pr, manual]
+levels:
+  L0_static:
+    - pnpm -C ui exec tsc --noEmit
+    - ruff check server/
+    - python -c "import json; json.load(open('shared/telemetry_frame.json'))"
+  L1_unit:
+    - pytest server/tests -q --ignore=server/tests/test_contract.py
+  L2_contract:
+    - checks/ws-frame-schema.yaml
+    - checks/openapi-diff.yaml
+  L3_integration:
+    - checks/service-boot.yaml
+    - checks/replay-session.yaml
+  L4_human:
+    - checks/live-browser-session.yaml   # gate: human + real board
+gates:
+  block_on: [L0_static, L1_unit, L2_contract]
+  warn_on:   [L3_integration]
+  human_approval_for: [shared/ schema changes, route signature changes,
+                       new dependencies, merges to main]
+report:
+  format: table
+  evidence: [exit_code, stdout_hash, openapi_diff]
+```

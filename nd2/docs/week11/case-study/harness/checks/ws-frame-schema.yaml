@@ -1,0 +1,12 @@
+# check: ws-frame-schema (L2)
+
+name: ws-frame-schema
+level: L2_contract
+command: |
+  pytest server/tests/test_ws_replay.py -q
+expect:
+  exit_code: 0
+  stdout_contains: ["passed"]
+evidence: [exit_code, pytest_output]
+note: replays samples/ws_session.jsonl through the real WS handler; every frame
+must validate against shared/telemetry_frame.json and seq must be monotonic.

@@ -1,0 +1,13 @@
+# check: simulated-cell (L3)
+
+name: simulated-cell
+level: L3_integration
+command: |
+  python -m cellpilot simulate --fixture samples/cycle_a.jsonl --dry-run-actuators
+expect:
+  exit_code: 0
+  stdout_contains: ["faults=0", "estop_latency_ms"]
+evidence: [stdout_hash, state_trace]
+note: full control loop with actuators in dry-run. faults=0 required; the
+estop_latency_ms figure is reported for human review even though the injected
+fault tests already bound it.

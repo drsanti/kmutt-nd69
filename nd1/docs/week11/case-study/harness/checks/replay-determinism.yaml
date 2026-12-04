@@ -1,0 +1,15 @@
+# check: replay-determinism (L2)
+# Acceptance check from the Week 10 spec, made executable.
+
+name: replay-determinism
+level: L2_contract
+command: |
+  python -m ghbuddy status --replay samples/demo.csv > /tmp/run_a.txt
+  python -m ghbuddy status --replay samples/demo.csv > /tmp/run_b.txt
+  diff -q /tmp/run_a.txt /tmp/run_b.txt
+expect:
+  exit_code: 0
+  stdout_contains: ["lost", "t_us"]     # output must expose loss + timestamps
+evidence: [stdout_hash, diff_exit_code]
+note: identical output twice proves the replay path is deterministic —
+the same property the mini-challenge spec required.
