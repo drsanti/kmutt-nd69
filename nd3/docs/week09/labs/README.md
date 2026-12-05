@@ -88,7 +88,9 @@ robotos detect          # look for:  Firmware: robotos-fw/0.3.2 (protocol 3)
 If it shows an older version (or says *older firmware; update*), flash the new one — **always pass your board**:
 
 ```bash
-robotos flash-firmware --board ws28p        # or: --board es3c28p
+robotos flash-firmware --board ws28p                    # or: --board es3c28p
+# robotos flash-firmware --port COM17 --board ws28p     # or: --board es3c28p
+# robotos flash-firmware --port COM5 --board es3c28p    # or: --board es3c28p
 ```
 
 It downloads the newest firmware, flashes it (about 1 minute), and checks the board. Run `robotos detect` again and confirm `robotos-fw/0.3.2`.

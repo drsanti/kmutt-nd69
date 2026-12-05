@@ -20,6 +20,20 @@
 > ⏳ **กำหนดการ:** ปิดรับและปิดแก้ไขข้อมูล **วันจันทร์ที่ 7 ธันวาคม 2026 เวลา 23:59 น.** (เวลาไทย)  
 > 📝 **แบบฟอร์มลงทะเบียน:** [ยืนยันเข้าร่วม On-site ครั้งที่ 2 (Google Form)](https://forms.gle/xDbBq7BiJg9rANkJ8)
 
+---
+
+
+
+
+
+---
+
+> [!NOTE]
+> ### 🔬 Week 10–11: Architecture Lecture & Working with AI Agents
+> เอกสารประจำสัปดาห์ที่ 10 (Lecture: การออกแบบระบบเมื่อ AI เขียนโค้ด) และสัปดาห์ที่ 11 (Supplementary: การทำงานร่วมกับ AI Agent — AGENTS.md, Skills, Prompt, Hermes harness)
+> - 🟢 **ND01 (Embedded & Hardware):** [Week 10 ND01](nd1/docs/week10/README.md) · [Week 11 ND01](nd1/docs/week11/README.md)
+> - 🔵 **ND02 (Application Developers):** [Week 10 ND02](nd2/docs/week10/README.md) · [Week 11 ND02](nd2/docs/week11/README.md)
+> - 🟣 **ND03 (Automation & Robotics):** [Week 10 ND03](nd3/docs/week10/README.md) · [Week 11 ND03](nd3/docs/week11/README.md)
 
 ---
 
@@ -90,13 +104,21 @@
 
 ## Table of contents
 
-- [Learning tracks](#learning-tracks)
-- [Week 07 — Foundations of Edge AI](#week-07--foundations-of-edge-ai)
-- [Class schedule](#class-schedule)
-- [Mini-Project #1 (Week 06)](#mini-project-1-week-06)
-- [ND01 — Embedded & Hardware](#nd01--embedded--hardware)
-- [ND02 — Application Developers](#nd02--application-developers)
-- [ND03 — Automation & Robotics](#nd03--automation--robotics)
+- [KMUTT ND69](#kmutt-nd69)
+  - [Table of contents](#table-of-contents)
+  - [Learning tracks](#learning-tracks)
+  - [Week 07 — Foundations of Edge AI](#week-07--foundations-of-edge-ai)
+  - [Class schedule](#class-schedule)
+  - [Mini-Project #1 (Week 06)](#mini-project-1-week-06)
+  - [ND01 — Embedded \& Hardware](#nd01--embedded--hardware)
+    - [Thai](#thai)
+    - [English](#english)
+  - [ND02 — Application Developers](#nd02--application-developers)
+    - [Thai](#thai-1)
+    - [English](#english-1)
+  - [ND03 — Automation \& Robotics](#nd03--automation--robotics)
+    - [Thai](#thai-2)
+    - [English](#english-2)
 
 Each folder has a `README.md` with its own table of contents. This page links those indexes and every lesson.
 
@@ -166,6 +188,8 @@ Each course totals **29.5 h**: Online 21 h + Onsite 8.5 h.
 - [Week 07 — Edge AI Theory](nd1/docs/week07/README.md)
 - [Week 08 — Edge AI Data, Training, Testing, and Firmware](nd1/docs/week08/README.md)
 - [Week 09 — Seeing the Signal: Visualization for Edge AI](nd1/docs/week09/README.md)
+- [Week 10 — The System You Built: Architecture & Design Lecture](nd1/docs/week10/README.md)
+- [Week 11 — Working with AI Agents](nd1/docs/week11/README.md)
 - [Thai lessons](nd1/docs/week02/lessons/README.md)
 - [Thai illustrations](nd1/docs/week02/lessons/images/README.md)
 - [English edition](nd1/docs/week02/lessons/EN/README.md)
@@ -238,6 +262,8 @@ Each course totals **29.5 h**: Online 21 h + Onsite 8.5 h.
 - [Week 08 — Edge AI: Web Audio Analyser & Real-time KWS Inference (Web App Lab)](nd2/docs/week08/labs/README.md)
 - [Week 09 — Seeing the Signal, from Node.js: Visualization for Edge AI](nd2/docs/week09/README.md)
 - [Week 09 labs (TypeScript, Node.js 22+, robotos-board, WebSocket model service)](nd2/docs/week09/labs/README.md)
+- [Week 10 — The System You Built: Architecture & Design Lecture](nd2/docs/week10/README.md)
+- [Week 11 — Working with AI Agents](nd2/docs/week11/README.md)
 - [Thai lessons](nd2/docs/week02/lessons/README.md)
 - [Thai illustrations](nd2/docs/week02/lessons/images/README.md)
 - [English edition](nd2/docs/week02/lessons/EN/README.md)
@@ -288,6 +314,8 @@ Each course totals **29.5 h**: Online 21 h + Onsite 8.5 h.
 - [Week 08 — Edge AI: 50 Hz IMU Gesture Recognition & Robot FSM (Robotics Lab)](nd3/docs/week08/labs/README.md)
 - [Week 09 — A Living Factory Cell: Drawing and Animating Automation on a Device](nd3/docs/week09/README.md)
 - [Week 09 labs (animation loops, tilt conveyor, 2-link robot arm kinematics, digital twin state machine)](nd3/docs/week09/labs/README.md)
+- [Week 10 — The System You Built: Architecture & Design Lecture](nd3/docs/week10/README.md)
+- [Week 11 — Working with AI Agents](nd3/docs/week11/README.md)
 - [Thai lessons](nd3/docs/week02/lessons/README.md)
 - [Thai illustrations](nd3/docs/week02/lessons/images/README.md)
 - [English edition](nd3/docs/week02/lessons/EN/README.md)
