@@ -23,14 +23,17 @@
 > [!IMPORTANT]
 > ### 🎯 Week 12: Final Project — Project Proposal
 > เอกสารข้อเสนอโครงการเพื่อขอทุนจากหน่วยงานภายใน หน่วยงานภาครัฐ หรือจากภาคเอกชน
-> - 🟢 **ND01 (Embedded & Hardware):** [Week 12 ND01](nd1/docs/week12/README.md)
-> - 🔵 **ND02 (Application Developers):** [Week 12 ND02](nd2/docs/week12/README.md)
-> - 🟣 **ND03 (Automation & Robotics):** [Week 12 ND03](nd3/docs/week12/README.md)
+> - 🟢 **ND01 (Embedded & Hardware):** [Week 12 ND01](nd1/docs/week12/README.md) | [ส่งงาน ND1](https://docs.google.com/forms/d/e/1FAIpQLSdUCMCcTZxWDDaJQsfFiEs8ZyI39o01h7qpsR9AgCn7MOdlng/viewform)
+> - 🔵 **ND02 (Application Developers):** [Week 12 ND02](nd2/docs/week12/README.md) | [ส่งงาน ND2](https://docs.google.com/forms/d/e/1FAIpQLSemMTOmQBx_Npzd1HW07XIe294u-l-RHr13rKB4HGpngTGmog/viewform)
+> - 🟣 **ND03 (Automation & Robotics):** [Week 12 ND03](nd3/docs/week12/README.md) | [ส่งงาน ND3](https://docs.google.com/forms/d/e/1FAIpQLScjS3iH3DUGOEO9mYhGxr0yfhmk7T7x4iKkxlRPYyDKtjRj9w/viewform)
 >
-> 📝 **Google Form:** https://docs.google.com/forms/d/e/1FAIpQLSdUCMCcTZxWDDaJQsfFiEs8ZyI39o01h7qpsR9AgCn7MOdlng/viewform
-> ⏳ **กำหนดส่งงาน:** ภายในเดือนธันวาคม 2569
+> ⏳ **กำหนดส่งงาน:** ภายใน วันที่ **10 มกราคม 2570** 
 
 ---
+
+[GGG](https://google.com)
+
+
 
 
 > [!NOTE]
