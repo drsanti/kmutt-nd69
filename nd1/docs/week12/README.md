@@ -19,6 +19,4 @@
 
 **Google Form:** https://docs.google.com/forms/d/e/1FAIpQLSdUCMCcTZxWDDaJQsfFiEs8ZyI39o01h7qpsR9AgCn7MOdlng/viewform
 
-## กำหนดส่งงาน
-
-ส่งงานภายในเดือนธันวาคม
+> ⏳ **กำหนดส่งงาน:** ภายใน วันที่ **10 มกราคม 2570** 

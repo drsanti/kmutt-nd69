@@ -17,8 +17,6 @@
 2. ตรวจสอบให้มั่นใจว่า link สามารถเข้าถึงได้จากบุคคลอื่น
 3. นำลิงก์ไปส่งใน Google Form
 
-**Google Form:** https://docs.google.com/forms/d/e/1FAIpQLSdUCMCcTZxWDDaJQsfFiEs8ZyI39o01h7qpsR9AgCn7MOdlng/viewform
+**Google Form:** https://docs.google.com/forms/d/e/1FAIpQLSemMTOmQBx_Npzd1HW07XIe294u-l-RHr13rKB4HGpngTGmog/viewform
 
-## กำหนดส่งงาน
-
-ส่งงานภายในเดือนธันวาคม
+> ⏳ **กำหนดส่งงาน:** ภายใน วันที่ **10 มกราคม 2570** 
