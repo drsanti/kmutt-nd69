@@ -7,26 +7,31 @@
 
 ![Course cover](images/cover.png)
 
+
 ---
 
 > [!IMPORTANT]
-> ### 📢 ยืนยันเข้าร่วม On-site ครั้งที่ 2 | KMUTT ND69
-> สำหรับผู้ที่ยืนยันจะมา On-site ครั้งที่ 2 กรุณาเลือกเฉพาะ Module ที่ลงทะเบียนไว้และจะเข้าร่วมจริง
-> - 🟢 **ND69-1 (ND01 — Embedded & Hardware):** วันเสาร์ที่ 12 ธ.ค. 2026 | 09:00–12:15 น.
-> - 🔵 **ND69-2 (ND02 — Application Developers):** วันเสาร์ที่ 12 ธ.ค. 2026 | 13:00–16:15 น.
-> - 🟣 **ND69-3 (ND03 — Automation & Robotics):** วันอาทิตย์ที่ 13 ธ.ค. 2026 | 09:00–12:15 น.
+> ### 🚀 สิทธิประโยชน์สำหรับผู้ลงทะเบียนระบบ KMUTT
+> ผู้ที่ลงทะเบียนในระบบ KMUTT จะได้รับสิทธิ์เข้าถึงเนื้อหาใหม่ที่จะเผยแพร่ต่อไป รวมถึง:
+> - เข้าถึงซอฟต์แวร์และเครื่องมือที่จะเปิดตัวในปีหน้า
+> - เข้าถึง Content ออนไลน์บน YouTube ที่จะเผยแพร่ในปีหน้า
+> - อัปเดตข้อมูลและทรัพยากรการเรียนรู้ล่าสุด
+> - ได้สิทธิ์สำหรับการสัมมนาและอบรมใน 3 หลักสูตรถัดไปก่อนคนอื่น
+
+---
+
+> [!IMPORTANT]
+> ### 🎯 Week 12: Final Project — Project Proposal
+> เอกสารข้อเสนอโครงการเพื่อขอทุนจากหน่วยงานภายใน หน่วยงานภาครัฐ หรือจากภาคเอกชน
+> - 🟢 **ND01 (Embedded & Hardware):** [Week 12 ND01](nd1/docs/week12/README.md)
+> - 🔵 **ND02 (Application Developers):** [Week 12 ND02](nd2/docs/week12/README.md)
+> - 🟣 **ND03 (Automation & Robotics):** [Week 12 ND03](nd3/docs/week12/README.md)
 >
-> 📍 **สถานที่:** อาคารเรียนรวม 4 (CB4 / S12) ชั้น 7 มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี (บางมด) — [🗺️ Google Maps](https://www.google.com/maps/dir//10140+126+Phuttha+Bucha+Rd,+Bang+Mot,+Thung+Khru,+Bangkok+10140/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x30e2a3d6dafa8c75:0x96e2ce9e0645dae1?entry=s&ved=1t:269504&ictx=111) (มีทีม TA รอต้อนรับและนำไปยังห้องอบรม)  
-> ⏳ **กำหนดการ:** ปิดรับและปิดแก้ไขข้อมูล **วันจันทร์ที่ 7 ธันวาคม 2026 เวลา 23:59 น.** (เวลาไทย)  
-> 📝 **แบบฟอร์มลงทะเบียน:** [ยืนยันเข้าร่วม On-site ครั้งที่ 2 (Google Form)](https://forms.gle/xDbBq7BiJg9rANkJ8)
+> 📝 **Google Form:** https://docs.google.com/forms/d/e/1FAIpQLSdUCMCcTZxWDDaJQsfFiEs8ZyI39o01h7qpsR9AgCn7MOdlng/viewform
+> ⏳ **กำหนดส่งงาน:** ภายในเดือนธันวาคม 2569
 
 ---
 
-
-
-
-
----
 
 > [!NOTE]
 > ### 🔬 Week 10–11: Architecture Lecture & Working with AI Agents
@@ -93,6 +98,20 @@
 > 📖 คู่มือศึกษาประกอบ: [GitHub Hands-On: A Practical Guide for Beginners](https://github.com/drsanti/github-hands-on)
 
 ---
+
+> [!IMPORTANT]
+> ### ~~📢 ยืนยันเข้าร่วม On-site ครั้งที่ 2 | KMUTT ND69~~
+> ~~สำหรับผู้ที่ยืนยันจะมา On-site ครั้งที่ 2 กรุณาเลือกเฉพาะ Module ที่ลงทะเบียนไว้และจะเข้าร่วมจริง~~
+> ~~- 🟢 **ND69-1 (ND01 — Embedded & Hardware):** วันเสาร์ที่ 12 ธ.ค. 2026 | 09:00–12:15 น.~~
+> ~~- 🔵 **ND69-2 (ND02 — Application Developers):** วันเสาร์ที่ 12 ธ.ค. 2026 | 13:00–16:15 น.~~
+> ~~- 🟣 **ND69-3 (ND03 — Automation & Robotics):** วันอาทิตย์ที่ 13 ธ.ค. 2026 | 09:00–12:15 น.~~
+>
+> ~~📍 **สถานที่:** อาคารเรียนรวม 4 (CB4 / S12) ชั้น 7 มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี (บางมด) — [🗺️ Google Maps](https://www.google.com/maps/dir//10140+126+Phuttha+Bucha+Rd,+Bang+Mot,+Thung+Khru,+Bangkok+10140/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x30e2a3d6dafa8c75:0x96e2ce9e0645dae1?entry=s&ved=1t:269504&ictx=111) (มีทีม TA รอต้อนรับและนำไปยังห้องอบรม)~~  
+> ~~⏳ **กำหนดการ:** ปิดรับและปิดแก้ไขข้อมูล **วันจันทร์ที่ 7 ธันวาคม 2026 เวลา 23:59 น.** (เวลาไทย)~~  
+> ~~📝 **แบบฟอร์มลงทะเบียน:** [ยืนยันเข้าร่วม On-site ครั้งที่ 2 (Google Form)](https://forms.gle/xDbBq7BiJg9rANkJ8)~~
+
+---
+
 
 > เอกสารประกอบการเรียนการสอน — จากฮาร์ดแวร์จริง สู่ซอฟต์แวร์ที่เข้าใจโลกกายภาพ
 
@@ -190,6 +209,7 @@ Each course totals **29.5 h**: Online 21 h + Onsite 8.5 h.
 - [Week 09 — Seeing the Signal: Visualization for Edge AI](nd1/docs/week09/README.md)
 - [Week 10 — The System You Built: Architecture & Design Lecture](nd1/docs/week10/README.md)
 - [Week 11 — Working with AI Agents](nd1/docs/week11/README.md)
+- [Week 12 — Final Project](nd1/docs/week12/README.md)
 - [Thai lessons](nd1/docs/week02/lessons/README.md)
 - [Thai illustrations](nd1/docs/week02/lessons/images/README.md)
 - [English edition](nd1/docs/week02/lessons/EN/README.md)
@@ -264,6 +284,7 @@ Each course totals **29.5 h**: Online 21 h + Onsite 8.5 h.
 - [Week 09 labs (TypeScript, Node.js 22+, robotos-board, WebSocket model service)](nd2/docs/week09/labs/README.md)
 - [Week 10 — The System You Built: Architecture & Design Lecture](nd2/docs/week10/README.md)
 - [Week 11 — Working with AI Agents](nd2/docs/week11/README.md)
+- [Week 12 — Final Project](nd2/docs/week12/README.md)
 - [Thai lessons](nd2/docs/week02/lessons/README.md)
 - [Thai illustrations](nd2/docs/week02/lessons/images/README.md)
 - [English edition](nd2/docs/week02/lessons/EN/README.md)
@@ -316,6 +337,7 @@ Each course totals **29.5 h**: Online 21 h + Onsite 8.5 h.
 - [Week 09 labs (animation loops, tilt conveyor, 2-link robot arm kinematics, digital twin state machine)](nd3/docs/week09/labs/README.md)
 - [Week 10 — The System You Built: Architecture & Design Lecture](nd3/docs/week10/README.md)
 - [Week 11 — Working with AI Agents](nd3/docs/week11/README.md)
+- [Week 12 — Final Project](nd3/docs/week12/README.md)
 - [Thai lessons](nd3/docs/week02/lessons/README.md)
 - [Thai illustrations](nd3/docs/week02/lessons/images/README.md)
 - [English edition](nd3/docs/week02/lessons/EN/README.md)

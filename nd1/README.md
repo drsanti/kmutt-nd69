@@ -16,4 +16,5 @@ ESP32-S3 board, firmware, and FreeRTOS.
 - [Week 06 — Self-learning and Mini-Project #1](docs/week06/README.md)
 - [Week 07 — Edge AI Theory](docs/week07/README.md)
 - [Week 08 — Edge AI Data, Training, Testing, and Firmware](docs/week08/README.md)
+- [Week 12 — Final Project](docs/week12/README.md)
 - [Course index](../README.md)

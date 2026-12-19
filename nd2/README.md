@@ -16,4 +16,5 @@ Web Serial, Web Bluetooth, and TypeScript applications.
 - [Week 06 — Self-learning and Mini-Project #1](docs/week06/README.md)
 - [Week 07 — Edge AI Theory](docs/week07/README.md)
 - [Week 08 — Practical Edge AI Labs](docs/week08/labs/README.md)
+- [Week 12 — Final Project](docs/week12/README.md)
 - [Course index](../README.md)

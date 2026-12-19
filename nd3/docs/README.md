@@ -18,4 +18,5 @@ Course documents for the automation track.
 - [Week 09 — A Living Factory Cell](week09/README.md)
 - [Week 10 — The System You Built: Architecture & Design Lecture](week10/README.md)
 - [Week 11 — Working with AI Agents: Supplementary Guide](week11/README.md)
+- [Week 12 — Final Project](week12/README.md)
 - [Track index](../README.md)
