@@ -27,13 +27,11 @@
 > - 🔵 **ND02 (Application Developers):** [Week 12 ND02](nd2/docs/week12/README.md) | [ส่งงาน ND2](https://docs.google.com/forms/d/e/1FAIpQLSemMTOmQBx_Npzd1HW07XIe294u-l-RHr13rKB4HGpngTGmog/viewform)
 > - 🟣 **ND03 (Automation & Robotics):** [Week 12 ND03](nd3/docs/week12/README.md) | [ส่งงาน ND3](https://docs.google.com/forms/d/e/1FAIpQLScjS3iH3DUGOEO9mYhGxr0yfhmk7T7x4iKkxlRPYyDKtjRj9w/viewform)
 >
+> [ตัวอย่าง](nd1/docs/week12/examples)
+> 
 > ⏳ **กำหนดส่งงาน:** ภายใน วันที่ **10 มกราคม 2570** 
 
 ---
-
-[GGG](https://google.com)
-
-
 
 
 > [!NOTE]
