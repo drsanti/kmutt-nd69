@@ -5,6 +5,7 @@ Track: **ND03 — Automation & Robotics** · [Back to course home](../README.md)
 > **Total: Online 21 h + Onsite 8.5 h = 29.5 h**
 > - **Onsite session 1:** breaks 10:30–10:45 and 14:30–14:45; lunch 12:00–13:00
 > - **Onsite session 2:** one 15-minute break
+> - **Common Google Form submission deadline (all tracks):** Sunday, 10 January 2027, for every assignment submitted through Google Form, including [Mini-Project #1](../nd3/docs/week06/README.md), Project Proposal and Presentation ([Final Project](../nd3/docs/week12/README.md)).
 
 | # | Date | Format | Time | Topics and activities | Net hours | Location |
 |---:|---|---|---|---|---:|---|
