@@ -19,4 +19,5 @@
 
 **Google Form:** https://docs.google.com/forms/d/e/1FAIpQLSemMTOmQBx_Npzd1HW07XIe294u-l-RHr13rKB4HGpngTGmog/viewform
 
-> ⏳ **กำหนดส่งงาน:** ภายใน วันที่ **10 มกราคม 2570** 
+> ⏳ **กำหนดส่ง Final Project (Project Proposal + Presentation) วันเดียวสำหรับทุก Track:** ภายในวันอาทิตย์ที่ **10 มกราคม 2570 (2027-01-10)**
+> ไม่มีการส่ง Final Project เพิ่มในวันที่ 16–17 มกราคม 2570

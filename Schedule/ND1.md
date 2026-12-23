@@ -5,6 +5,7 @@ Track: **ND01 — Embedded & Hardware** · [Back to course home](../README.md) �
 > **Total: Online 21 h + Onsite 8.5 h = 29.5 h**
 > - **Onsite session 1:** breaks 10:30–10:45 and 14:30–14:45; lunch 12:00–13:00
 > - **Onsite session 2:** one 15-minute break
+> - **Common Google Form submission deadline (all tracks):** Sunday, 10 January 2027, for every assignment submitted through Google Form, including [Mini-Project #1](../nd1/docs/week06/README.md), Project Proposal and Presentation ([Final Project](../nd1/docs/week12/README.md)).
 
 | # | Date | Format | Time | Topics and activities | Net hours | Location |
 |---:|---|---|---|---|---:|---|
@@ -21,8 +22,8 @@ Track: **ND01 — Embedded & Hardware** · [Back to course home](../README.md) �
 | 11 | 2026-12-19 (Sat) | Online | 09:00–12:00 | Project review and troubleshooting: check progress, try out fixes, and get feedback to improve the Final Project | 3 | Online |
 | 12 | 2026-12-26 (Sat) | Self-study | — | Develop the Final Project independently | 0 | — |
 | 13 | 2027-01-02 (Sat) | Self-study | — | Develop the Final Project independently | 0 | — |
-| 14 | 2027-01-09 (Sat) | Self-study | — | Final Project readiness check | 0 | — |
-| 15 | 2027-01-16 (Sat) | Self-study | — | Submit the Final Project | 0 | — |
+| 14 | 2027-01-09 (Sat) | Self-study | — | Final Project readiness check; submit Project Proposal + Presentation by Sunday, 10 January 2027 · [Submission instructions](../nd1/docs/week12/README.md) | 0 | — |
+| 15 | 2027-01-16 (Sat) | Self-study | — | Self-study (no additional Final Project submission; deadline: 10 January 2027) | 0 | — |
 
 **Net hours:** Online 21 h + Onsite 8.5 h = 29.5 h. Self-study weeks carry 0 scheduled hours.
 

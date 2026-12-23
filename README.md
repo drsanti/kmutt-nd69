@@ -21,6 +21,9 @@
 ---
 
 > [!IMPORTANT]
+> ### 📅 กำหนดส่งงานผ่าน Google Form (ทั้ง ND01, ND02 และ ND03)
+> งานทุกชิ้นที่ส่งผ่าน Google Form ใช้กำหนดส่งเดียวกัน คือ วันอาทิตย์ที่ **10 มกราคม 2570 (2027-01-10)** ได้แก่ Mini-Project #1 และเอกสาร Final Project ทั้ง Project Proposal และ Presentation
+>
 > ### 🎯 Week 12: Final Project — Project Proposal
 > เอกสารข้อเสนอโครงการเพื่อขอทุนจากหน่วยงานภายใน หน่วยงานภาครัฐ หรือจากภาคเอกชน
 > - 🟢 **ND01 (Embedded & Hardware):** [Week 12 ND01](nd1/docs/week12/README.md) | [ส่งงาน ND1](https://docs.google.com/forms/d/e/1FAIpQLSdUCMCcTZxWDDaJQsfFiEs8ZyI39o01h7qpsR9AgCn7MOdlng/viewform)
@@ -29,7 +32,8 @@
 >
 > [ตัวอย่าง](nd1/docs/week12/examples)
 > 
-> ⏳ **กำหนดส่งงาน:** ภายใน วันที่ **10 มกราคม 2570** 
+> ⏳ **กำหนดส่ง Final Project (Project Proposal + Presentation) วันเดียวสำหรับทุก Track:** ภายในวันอาทิตย์ที่ **10 มกราคม 2570 (2027-01-10)**
+> ไม่มีการส่ง Final Project เพิ่มในวันที่ 16–17 มกราคม 2570
 
 ---
 
@@ -95,6 +99,8 @@
 > - 🟢 **ND01 Mini-Project 1:** [รายละเอียด Week 06](nd1/docs/week06/README.md) · [📝 ส่งงาน ND01 (Google Form)](https://forms.gle/hGqHgoEBDFinh2BfA)
 > - 🔵 **ND02 Mini-Project 1:** [รายละเอียด Week 06](nd2/docs/week06/README.md) · [📝 ส่งงาน ND02 (Google Form)](https://forms.gle/in4mUsBT5MvBwmXt6)
 > - 🟣 **ND03 Mini-Project 1:** [รายละเอียด Week 06](nd3/docs/week06/README.md) · [📝 ส่งงาน ND03 (Google Form)](https://forms.gle/pDp1SkyJ14mVRvfK7)
+>
+> ⏳ **กำหนดส่ง Mini-Project #1 ทุก Track:** ภายในวันอาทิตย์ที่ **10 มกราคม 2570 (2027-01-10)**
 >
 > 📖 คู่มือศึกษาประกอบ: [GitHub Hands-On: A Practical Guide for Beginners](https://github.com/drsanti/github-hands-on)
 
@@ -186,6 +192,8 @@ Each course totals **29.5 h**: Online 21 h + Onsite 8.5 h.
 ## Mini-Project #1 (Week 06)
 
 สัปดาห์แห่งการเรียนรู้ด้วยตนเองและจัดทำมินิโปรเจกต์ชิ้นที่ 1 (Self-learning & Mini-Project #1) — ทบทวนและสรุปองค์ความรู้ตลอด 5 สัปดาห์ที่ผ่านมา พร้อมฝึกปฏิบัติการใช้งาน Git & GitHub ([คู่มือ GitHub Hands-On](https://github.com/drsanti/github-hands-on))
+
+**กำหนดส่ง Mini-Project #1 ทุก Track:** ภายในวันอาทิตย์ที่ **10 มกราคม 2570 (2027-01-10)**
 
 | Track | รายละเอียดและข้อกำหนด | แบบฟอร์มส่งงาน (Google Form) |
 |---|---|---|
