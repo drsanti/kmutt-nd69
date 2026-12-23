@@ -21,8 +21,8 @@ Track: **ND03 — Automation & Robotics** · [Back to course home](../README.md)
 | 11 | 2026-12-20 (Sun) | Online | 09:00–12:00 | Final Project development guidelines | 3 | Online |
 | 12 | 2026-12-27 (Sun) | Self-study | — | Develop Mini-Project 2 and extend the Final Project | 0 | — |
 | 13 | 2027-01-03 (Sun) | Self-study | — | Submit Mini-Project 2 progress for feedback | 0 | — |
-| 14 | 2027-01-10 (Sun) | Self-study | — | Improve the Final Project independently | 0 | — |
-| 15 | 2027-01-17 (Sun) | Self-study | — | Submit the Final Project | 0 | — |
+| 14 | 2027-01-10 (Sun) | Self-study | — | Submit the Final Project (Project Proposal + Presentation) by 10 January 2027 · [Submission instructions](../nd3/docs/week12/README.md) | 0 | — |
+| 15 | 2027-01-17 (Sun) | Self-study | — | Self-study (no additional Final Project submission; deadline: 10 January 2027) | 0 | — |
 
 **Net hours:** Online 21 h + Onsite 8.5 h = 29.5 h. Self-study weeks carry 0 scheduled hours.
 
